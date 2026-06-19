@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Cruise Dinner Talk · 디너 테이블 영어 회화</title>
+<style>
+  @font-face {
+    font-family: 'GmarketSansMedium';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+    font-weight: normal; font-style: normal; font-display: swap;
+  }
+  @font-face {
+    font-family: 'GmarketSansBold';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+    font-weight: normal; font-style: normal; font-display: swap;
+  }
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+  :root {
+    --navy: #1B3A5C;
+    --navy-soft: #2c557e;
+    --gold: #D4A94A;
+    --gold-deep: #b8902f;
+    --ivory: #FAF7F2;
+    --paper: #fffdf9;
+    --line: #e6ddcd;
+    --ink: #2a2620;
+    --mute: #8a8170;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    padding-bottom: env(safe-area-inset-bottom);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .wrap { max-width: 600px; margin: 0 auto; padding: 0 22px; }
+
+  /* ===== HERO ===== */
+  .hero {
+    background:
+      radial-gradient(120% 80% at 50% -10%, rgba(212,169,74,.18), transparent 60%),
+      var(--navy);
+    color: #fff;
+    text-align: center;
+    padding: calc(58px + env(safe-area-inset-top)) 22px 52px;
+    position: relative;
+  }
+  .hero .rule {
+    width: 46px; height: 2px; background: var(--gold);
+    margin: 0 auto 22px;
+  }
+  .hero .overline {
+    font-family: 'GmarketSansMedium', sans-serif;
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: 'GmarketSansBold', sans-serif;
+    font-size: 27px;
+    line-height: 1.35;
+    letter-spacing: -.5px;
+    margin-bottom: 16px;
+  }
+  .hero p {
+    font-size: 14px;
+    color: rgba(255,255,255,.78);
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  .hero .anchor {
+    margin-top: 26px;
+    font-family: 'GmarketSansMedium', sans-serif;
+    font-size: 12.5px;
+    color: rgba(255,255,255,.55);
+    letter-spacing: .5px;
+  }
+  .hero .anchor b { color: var(--gold); font-family: 'GmarketSansBold', sans-serif; }
+
+  /* ===== PRACTICE TOGGLE (sticky) ===== */
+  .toolbar {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(250,247,242,.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 22px calc(10px + env(safe-area-inset-bottom)/4);
+  }
+  .toolbar-inner { max-width: 600px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .toolbar .hint { font-size: 12px; color: var(--mute); }
+  .toggle-btn {
+    font-family: 'GmarketSansMedium', sans-serif;
+    min-height: 50px;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 0 18px;
+    border: 1.5px solid var(--gold);
+    background: transparent;
+    color: var(--gold-deep);
+    border-radius: 40px;
+    font-size: 13.5px;
+    cursor: pointer;
+    transition: all .2s ease;
+    white-space: nowrap;
+  }
+  .toggle-btn.active { background: var(--gold); color: #fff; border-color: var(--gold); }
+  .toggle-btn:active { transform: scale(.96); }
+
+  /* ===== SECTION ===== */
+  section { padding: 46px 0 8px; }
+  .sec-head { margin-bottom: 26px; }
+  .sec-head .overline {
+    font-family: 'GmarketSansMedium', sans-serif;
+    color: var(--gold-deep);
+    letter-spacing: 3px;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 7px;
+  }
+  .sec-head h2 {
+    font-family: 'GmarketSansBold', sans-serif;
+    color: var(--navy);
+    font-size: 21px;
+    letter-spacing: -.4px;
+    line-height: 1.4;
+  }
+  .sec-head .desc { font-size: 13.5px; color: var(--mute); margin-top: 9px; }
+
+  /* ===== MINDSET ===== */
+  .mindset { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 22px 20px; }
+  .mindset .lead {
+    font-family: 'GmarketSansMedium', sans-serif;
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .mindset .lead b { color: var(--gold-deep); }
+  .flow { list-style: none; counter-reset: step; }
+  .flow li {
+    position: relative;
+    padding: 12px 0 12px 42px;
+    border-top: 1px dashed var(--line);
+    font-size: 14px;
+  }
+  .flow li:first-child { border-top: none; }
+  .flow li::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute; left: 0; top: 11px;
+    width: 28px; height: 28px;
+    background: var(--navy); color: var(--gold);
+    font-family: 'GmarketSansBold', sans-serif;
+    font-size: 13px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .flow li b { color: var(--navy); font-family: 'Noto Sans KR'; font-weight: 700; }
+
+  /* ===== COURSE (step) ===== */
+  .course { margin-bottom: 14px; }
+  .course-tab {
+    display: flex; align-items: baseline; gap: 12px;
+    padding-bottom: 12px; margin-bottom: 18px;
+    border-bottom: 2px solid var(--navy);
+  }
+  .course-tab .no {
+    font-family: 'GmarketSansBold', sans-serif;
+    color: var(--gold);
+    font-size: 26px;
+    line-height: 1;
+  }
+  .course-tab .t-en {
+    font-family: 'GmarketSansMedium', sans-serif;
+    color: var(--mute); font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase;
+    display: block; margin-bottom: 3px;
+  }
+  .course-tab .t-kr { font-family: 'GmarketSansBold', sans-serif; color: var(--navy); font-size: 18px; }
+
+  /* ===== PHRASE CARD ===== */
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 14px;
+    padding: 17px 16px 14px;
+    margin-bottom: 13px;
+  }
+  .card .tag {
+    font-family: 'GmarketSansMedium', sans-serif;
+    font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--gold-deep); margin-bottom: 9px; display: inline-block;
+  }
+  .card .en {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: -.2px;
+  }
+  .card .pron {
+    font-size: 12.5px; color: var(--gold-deep);
+    margin-top: 8px; line-height: 1.55;
+  }
+  .card .pron::before { content: "🔊 "; }
+  .card .kr {
+    font-size: 13.5px; color: var(--mute);
+    margin-top: 8px; line-height: 1.6;
+  }
+  .card .kr::before { content: "“"; }
+  .card .kr::after { content: "”"; }
+  .card .foot { margin-top: 12px; display: flex; justify-content: flex-end; }
+  .copy-btn {
+    min-height: 38px;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    background: #fff; color: var(--navy);
+    border-radius: 30px;
+    font-size: 12px; font-family: 'GmarketSansMedium', sans-serif;
+    cursor: pointer; transition: all .15s ease;
+  }
+  .copy-btn:active { transform: scale(.95); }
+  .copy-btn.done { background: var(--navy); color: var(--gold); border-color: var(--navy); }
+
+  /* ===== BONUS chips ===== */
+  .chips { display: flex; flex-direction: column; gap: 11px; }
+  .chip {
+    background: var(--paper); border: 1px solid var(--line);
+    border-radius: 14px; padding: 15px 16px;
+  }
+  .chip .en { color: var(--navy); font-size: 15px; font-weight: 500; line-height: 1.5; }
+  .chip .kr { font-size: 13px; color: var(--mute); margin-top: 6px; }
+  .chip .kr::before { content: "“"; } .chip .kr::after { content: "”"; }
+
+  .group-label {
+    font-family: 'GmarketSansMedium', sans-serif;
+    color: var(--navy); font-size: 14px;
+    margin: 22px 0 12px; display: flex; align-items: center; gap: 9px;
+  }
+  .group-label::before { content: ""; width: 16px; height: 2px; background: var(--gold); display: inline-block; }
+  .group-label:first-of-type { margin-top: 4px; }
+
+  /* ===== CLOSING ===== */
+  .closing {
+    text-align: center; background: var(--navy); color: #fff;
+    margin-top: 40px; padding: 44px 24px calc(46px + env(safe-area-inset-bottom));
+    border-radius: 24px 24px 0 0;
+  }
+  .closing .q {
+    font-family: 'GmarketSansMedium', sans-serif;
+    font-style: italic; color: var(--gold);
+    font-size: 17px; line-height: 1.6; margin-bottom: 14px;
+  }
+  .closing p { font-size: 13.5px; color: rgba(255,255,255,.72); }
+  .closing .sig { margin-top: 18px; font-family: 'GmarketSansBold', sans-serif; color: #fff; letter-spacing: 1px; font-size: 14px; }
+  .closing .sig span { color: var(--gold); }
+
+  /* ===== reveal animation ===== */
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ===== practice mode ===== */
+  body.practice .kr,
+  body.practice .pron { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { transition: none; opacity: 1; transform: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* ===== small screens ===== */
+  @media (max-width: 520px) {
+    .wrap { padding: 0 18px; }
+    .hero h1 { font-size: 24px; }
+    .sec-head h2 { font-size: 19px; }
+  }
+  @media (max-width: 360px) {
+    .hero h1 { font-size: 21px; }
+    .toolbar .hint { display: none; }
+    .toolbar-inner { justify-content: center; }
+    .card .en, .chip .en { font-size: 15px; }
+    .course-tab .t-kr { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="rule"></div>
+    <div class="overline">Cruise Dinner Talk</div>
+    <h1>디너 테이블에서<br>자연스럽게 친해지는 법</h1>
+    <p>크루즈 식사 자리에서 처음 만난 사람들과<br>부담 없이 대화하고 연락처까지 주고받는 영어 표현집</p>
+    <div class="anchor"><b>퇴사 10년</b> · <b>여행 2년</b> · <b>크루즈 17번째</b></div>
+  </header>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <span class="hint">영어만 보면서 소리 내어 연습해보세요</span>
+      <button class="toggle-btn" id="practiceToggle" aria-pressed="false">🇰🇷 한국어 가리기</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <!-- MINDSET -->
+    <section>
+      <div class="sec-head reveal">
+        <span class="overline">The Mindset</span>
+        <h2>핵심은 "일 얘기를 먼저 안 하는 것"</h2>
+        <p class="desc">라이프스타일로 호기심을 먼저 끌고, 상대가 물어볼 때 가볍게 답하면 부담이 없어요.</p>
+      </div>
+      <div class="mindset reveal">
+        <p class="lead">멤버십·수입 얘기를 먼저 꺼내면 <b>"나한테 뭐 팔려나?"</b> 신호가 켜져요. 대화의 흐름은 이렇게:</p>
+        <ul class="flow">
+          <li><b>여행 그 자체</b>로 자기소개 → 호기심 유발</li>
+          <li>상대가 <b>"What do you do?"</b> 물어볼 때 → 가볍게 답</li>
+          <li><b>인스타 교환</b>으로 자연스럽게 연락처 확보</li>
+          <li>진짜 관심 보이면 → 그때 <b>링크 공유</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COURSE 1 -->
+    <section>
+      <div class="course reveal">
+        <div class="course-tab">
+          <span class="no">01</span>
+          <div>
+            <span class="t-en">First Impression</span>
+            <span class="t-kr">자기소개 — 여행으로 시작하기</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag">기본형 · 추천</span>
+          <p class="en">Hi, I'm Bella, from South Korea. I'm actually traveling full-time right now. After this cruise, I'm doing one more in the Mediterranean, then flying to the US for two more cruises in the Caribbean before heading home.</p>
+          <p class="pron">하이, 아임 벨라, 프롬 사우스 코리아. 아임 액츄얼리 트래블링 풀타임 라잇 나우…</p>
+          <p class="kr">안녕하세요, 한국에서 온 벨라예요. 저는 지금 풀타임으로 여행 중이에요. 이 크루즈 끝나면 지중해에서 한 번 더 타고, 미국으로 가서 카리브해 크루즈를 두 번 더 타고 집에 가요.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">짧고 캐주얼하게</span>
+          <p class="en">Hi, I'm Bella from Korea! I'm kind of a full-time traveler these days — I'm on a few back-to-back cruises this summer.</p>
+          <p class="pron">하이, 아임 벨라 프롬 코리아! 아임 카인드 오브 어 풀타임 트래블러 디즈 데이즈…</p>
+          <p class="kr">안녕하세요, 한국에서 온 벨라예요! 요즘 거의 풀타임 여행자처럼 지내요 — 이번 여름에 크루즈를 연달아 타고 있어요.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">따뜻하게 · 이야기 톤</span>
+          <p class="en">I'm Bella, from Seoul. Honestly, this is my whole life right now — I travel full-time, and this is just one of several cruises I'm taking this season.</p>
+          <p class="pron">아임 벨라, 프롬 서울. 어니스틀리, 디스 이즈 마이 홀 라이프 라잇 나우…</p>
+          <p class="kr">서울에서 온 벨라예요. 솔직히 지금 이게 제 삶 전부예요 — 풀타임으로 여행하고, 이번 시즌에 타는 여러 크루즈 중 하나죠.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE 2 -->
+    <section>
+      <div class="course reveal">
+        <div class="course-tab">
+          <span class="no">02</span>
+          <div>
+            <span class="t-en">"What do you do?"</span>
+            <span class="t-kr">직업 질문 대응 — 라이프스타일로</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag">기본형 · 추천</span>
+          <p class="en">I work remotely for a US company. My work is basically helping people build a lifestyle where they can travel freely and work from anywhere.</p>
+          <p class="pron">아이 워크 리모틀리 포 어 유에스 컴퍼니. 마이 워크 이즈 베이시클리…</p>
+          <p class="kr">미국 회사에서 원격으로 일해요. 제 일은 한마디로, 사람들이 자유롭게 여행하면서 어디서든 일할 수 있는 삶을 만들도록 돕는 거예요.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">담백하게</span>
+          <p class="en">I have a remote job with a US-based company. Most of what I do is helping people create a life that isn't tied to one place.</p>
+          <p class="pron">아이 해브 어 리모트 잡 위드 어 유에스 베이스드 컴퍼니…</p>
+          <p class="kr">미국에 본사를 둔 회사에서 원격으로 일해요. 주로 하는 일은 사람들이 한 곳에 매이지 않는 삶을 만들도록 돕는 거예요.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">가볍게 · 위트 있게</span>
+          <p class="en">Honestly? My job is kind of traveling! I work remotely for a US company, helping people design a more location-free lifestyle.</p>
+          <p class="pron">어니스틀리? 마이 잡 이즈 카인드 오브 트래블링!</p>
+          <p class="kr">솔직히요? 제 일이 거의 여행이에요! 미국 회사에서 원격으로 일하면서, 사람들이 장소에 얽매이지 않는 삶을 설계하도록 돕고 있어요.</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE 3 -->
+    <section>
+      <div class="course reveal">
+        <div class="course-tab">
+          <span class="no">03</span>
+          <div>
+            <span class="t-en">Stay in Touch</span>
+            <span class="t-kr">연락처 교환 — 인스타로</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag">기본형 · 추천</span>
+          <p class="en">Are you on Instagram? I post all my cruise adventures there — I'd love to stay in touch!</p>
+          <p class="pron">아 유 온 인스타그램? 아이 포스트 올 마이 크루즈 어드벤처스 데어…</p>
+          <p class="kr">인스타 하세요? 제 크루즈 여행을 다 거기 올려요 — 계속 연락하고 지내요!</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">서로 자연스럽게</span>
+          <p class="en">This has been so fun. Should we swap Instagrams so we can keep in touch?</p>
+          <p class="pron">디스 해즈 빈 쏘 펀. 슈드 위 스왑 인스타그램즈…</p>
+          <p class="kr">너무 즐거웠어요. 우리 인스타 교환해서 계속 연락할까요?</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">상대에게 먼저 관심</span>
+          <p class="en">I'd love to follow your travels too! What's your Instagram?</p>
+          <p class="pron">아이드 러브 투 팔로우 유어 트래블즈 투! 왓츠 유어 인스타그램?</p>
+          <p class="kr">저도 그쪽 여행 보고 싶어요! 인스타 아이디가 뭐예요?</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE 4 -->
+    <section>
+      <div class="course reveal">
+        <div class="course-tab">
+          <span class="no">04</span>
+          <div>
+            <span class="t-en">Share the Link</span>
+            <span class="t-kr">링크 공유 — 관심 보일 때만</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag">자료처럼 · 추천</span>
+          <p class="en">I actually have a page with all my cruise guides and tips — want me to send it to you?</p>
+          <p class="pron">아이 액츄얼리 해브 어 페이지 위드 올 마이 크루즈 가이즈 앤 팁스…</p>
+          <p class="kr">제가 크루즈 가이드랑 팁을 다 모아둔 페이지가 있어요 — 보내드릴까요?</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+
+        <div class="card">
+          <span class="tag">가볍게 · DM으로</span>
+          <p class="en">If you're curious, I put together a little page about my cruise life. I'll drop the link in your DMs!</p>
+          <p class="pron">이프 유어 큐리어스, 아이 풋 투게더 어 리틀 페이지…</p>
+          <p class="kr">궁금하시면, 제 크루즈 라이프 정리한 페이지가 있어요. DM으로 링크 보내드릴게요!</p>
+          <div class="foot"><button class="copy-btn">복사</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BONUS -->
+    <section>
+      <div class="sec-head reveal">
+        <span class="overline">Keep It Flowing</span>
+        <h2>대화를 이어가는 작은 질문들</h2>
+        <p class="desc">소개 사이사이에 던지면 어색함이 사라지고 대화가 술술 풀려요.</p>
+      </div>
+
+      <div class="reveal">
+        <div class="group-label">대화 여는 질문</div>
+        <div class="chips">
+          <div class="chip"><p class="en">Where are you all from?</p><p class="kr">다들 어디서 오셨어요?</p></div>
+          <div class="chip"><p class="en">Is this your first cruise?</p><p class="kr">크루즈 처음이세요?</p></div>
+          <div class="chip"><p class="en">What's been your favorite port so far?</p><p class="kr">지금까지 가장 좋았던 기항지는 어디예요?</p></div>
+          <div class="chip"><p class="en">What made you choose this itinerary?</p><p class="kr">이 일정은 어떻게 고르게 되셨어요?</p></div>
+        </div>
+
+        <div class="group-label">헤어질 때 한마디</div>
+        <div class="chips">
+          <div class="chip"><p class="en">It was so lovely meeting you — let's definitely keep in touch!</p><p class="kr">만나서 정말 반가웠어요 — 우리 꼭 계속 연락해요!</p></div>
+          <div class="chip"><p class="en">I hope we run into each other again on the ship!</p><p class="kr">배에서 또 마주치면 좋겠어요!</p></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="closing reveal">
+    <p class="q">"여행은 일이고, 사람들과의 만남은 그 여행의 가장 좋은 부분."</p>
+    <p>오늘 저녁, 편하게 한 마디 건네보세요.</p>
+    <div class="sig">CRUISE NOMAD · <span>BELLA</span></div>
+  </footer>
+
+<script>
+  // practice mode toggle
+  (function () {
+    var btn = document.getElementById('practiceToggle');
+    btn.addEventListener('click', function () {
+      var on = document.body.classList.toggle('practice');
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '🇰🇷 한국어 보기' : '🇰🇷 한국어 가리기';
+    });
+  })();
+
+  // copy buttons
+  (function () {
+    var btns = document.querySelectorAll('.copy-btn');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var en = b.closest('.card').querySelector('.en').textContent.trim();
+        var done = function () {
+          b.classList.add('done');
+          b.textContent = '복사됨 ✓';
+          setTimeout(function () { b.classList.remove('done'); b.textContent = '복사'; }, 1400);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(en).then(done).catch(function () { fallback(en); done(); });
+        } else { fallback(en); done(); }
+      });
+    });
+    function fallback(text) {
+      var t = document.createElement('textarea');
+      t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.focus(); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t);
+    }
+  })();
+
+  // scroll reveal
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
+</body>
+</html>
